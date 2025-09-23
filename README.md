@@ -10,7 +10,7 @@ It includes **exploratory data analysis (EDA)**, preprocessing, time series deco
    - Handled missing values, resampled time series data, and normalized features.
 
 2. **Modeling**
-   - Implemented **LSTM** and **GRU** neural networks for sequential prediction.
+   - Implemented **LSTM** neural networks for sequential prediction.
    - Compared performance with baseline statistical models.
 
 3. **Evaluation**
