@@ -5,25 +5,16 @@ It includes **exploratory data analysis (EDA)**, preprocessing, time series deco
 
 ---
 
-## ⚙️ Project Workflow
+## ⚙️ Workflow
+1. **Data Preprocessing**
+   - Handled missing values, resampled time series data, and normalized features.
 
-1. **Exploratory Data Analysis (EDA)**  
-   - Reviewed distributions of meteorological and pollutant variables.  
-   - Explored seasonal and trend patterns of air temperature.  
-   - Checked for missing values and anomalies.  
+2. **Modeling**
+   - Implemented **LSTM** and **GRU** neural networks for sequential prediction.
+   - Compared performance with baseline statistical models.
 
-2. **Preprocessing**  
-   - Cleaned and normalized features using **RobustScaler**.  
-   - Engineered time-based features for sequence modeling.  
-   - Prepared multivariate inputs (pollutants, weather indicators).  
-
-3. **Time Series Decomposition**  
-   - Applied **classical decomposition** and **STL decomposition** to study long-term trends and seasonality in temperature.  
-
-4. **Deep Learning Modeling**  
-   - Implemented models such as fully connected networks, with potential extensions to **LSTM, GRU, or Transformers**.  
-   - Trained on historical data to forecast future air temperature.  
-   - Evaluated models using **MAE, RMSE, R², and MAPE**.  
+3. **Evaluation**
+   - Used RMSE and MAE to measure forecasting accuracy.
 
 ---
 
